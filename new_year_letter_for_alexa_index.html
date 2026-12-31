@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To My Darling, Alexa Euodia Yuwono • New Year's Letter 2026</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond, Great Vibes, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#0b1026',
+            twilight: '#1c1436',
+            champagne: '#f3d28c',
+            blush: '#f4a6b8',
+            ivory: '#fdf8f0',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base Midnight Romance Gradient */
+    body {
+      background: radial-gradient(circle at top, #1f1740 0%, #12102e 45%, #080c1f 100%);
+      color: #fdf8f0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(11, 16, 38, 0.6);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(243, 210, 140, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(243, 210, 140, 0.6);
+    }
+
+    /* Glassmorphism Card */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(28, 20, 54, 0.72), rgba(11, 16, 38, 0.84));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(243, 210, 140, 0.22);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    /* Parchment Card for Full Letter */
+    .parchment-card {
+      background: linear-gradient(160deg, #fffaf2 0%, #f8eedc 55%, #f3e4cb 100%);
+      color: #2c2119;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55), 0 0 40px rgba(243, 210, 140, 0.15);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+    }
+
+    /* Polaroid Frame Styling */
+    .polaroid {
+      background: #fdfbf7;
+      padding: 10px 10px 30px 10px;
+      border-radius: 6px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.15);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+      cursor: pointer;
+    }
+    .polaroid:hover {
+      transform: scale(1.04) rotate(0deg) !important;
+      box-shadow: 0 20px 44px rgba(243, 210, 140, 0.25), 0 10px 24px rgba(0, 0, 0, 0.55);
+      z-index: 20;
+    }
+    .polaroid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 3px;
+      display: block;
+    }
+
+    /* Floating Envelope Animation */
+    @keyframes floatEnvelope {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-12px) rotate(1deg); }
+    }
+    .animate-float {
+      animation: floatEnvelope 4.5s ease-in-out infinite;
+    }
+
+    /* Wax Seal Glow */
+    @keyframes pulseGold {
+      0%, 100% { box-shadow: 0 0 18px rgba(243, 210, 140, 0.5), inset 0 0 10px rgba(255, 255, 255, 0.35); }
+      50% { box-shadow: 0 0 34px rgba(243, 210, 140, 0.9), inset 0 0 16px rgba(255, 255, 255, 0.55); }
+    }
+    .wax-seal {
+      background: radial-gradient(circle at 32% 32%, #fbe3a8, #d4a348 55%, #996d21 100%);
+      animation: pulseGold 2.8s ease-in-out infinite;
+    }
+
+    /* Envelope Open Transition */
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .envelope-opened .envelope-flap {
+      transform: rotateX(180deg);
+    }
+    .envelope-opened .envelope-letter-peek {
+      transform: translateY(-48px);
+      opacity: 1;
+    }
+
+    /* Slide Fade Animation */
+    @keyframes slideFadeIn {
+      from { opacity: 0; transform: translateY(16px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .slide-animate {
+      animation: slideFadeIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Floating Hearts */
+    @keyframes floatUpHeart {
+      0% { transform: translateY(0) scale(0.7) rotate(0deg); opacity: 0; }
+      15% { opacity: 1; }
+      100% { transform: translateY(-85vh) scale(1.35) rotate(25deg); opacity: 0; }
+    }
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      pointer-events: none;
+      z-index: 60;
+      animation: floatUpHeart 3.2s ease-out forwards;
+    }
+
+    /* Hide scrollbar for horizontal strip */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="relative selection:bg-blush/30 selection:text-ivory">
+
+  <!-- Interactive Starry Sky, Bokeh & Fireworks Canvas -->
+  <canvas id="bgCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] opacity-0 pointer-events-none transition-all duration-500 translate-y-4 w-[90%] max-w-md">
+    <div class="glass-card rounded-2xl px-5 py-3.5 text-center border border-blush/40 shadow-2xl flex items-center justify-center gap-2.5">
+      <span class="text-xl">❤</span>
+      <p id="toastMessage" class="text-sm sm:text-base text-ivory font-medium"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       COVER SCREEN (BEFORE OPENING ENVELOPE)
+       ========================================================= -->
+  <section id="coverScreen" class="relative z-10 min-h-screen flex flex-col items-center justify-center px-5 py-10 text-center transition-all duration-700">
+    <div class="max-w-lg w-full flex flex-col items-center">
+      <!-- Date Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-champagne/10 border border-champagne/30 text-champagne text-xs sm:text-sm tracking-[0.2em] uppercase mb-6">
+        <span>✨</span>
+        <span>A New Year's Letter • December 31, 2026</span>
+      </div>
+
+      <!-- Heading -->
+      <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold text-ivory leading-tight mb-2">
+        To My Darling,
+      </h1>
+      <p class="font-script text-4xl sm:text-5xl md:text-6xl text-champagne drop-shadow-[0_2px_16px_rgba(243,210,140,0.45)] mb-10">
+        Alexa Euodia Yuwono
+      </p>
+
+      <!-- Interactive Glowing Wax-Sealed Envelope -->
+      <div id="envelopeWrapper" onclick="openLetter()" class="animate-float cursor-pointer group relative w-72 sm:w-80 h-48 sm:h-52 mb-10 select-none" role="button" aria-label="Buka Surat Ini">
+        <!-- Soft Golden Aura -->
+        <div class="absolute -inset-4 bg-gradient-to-tr from-champagne/25 via-blush/20 to-champagne/25 rounded-3xl blur-2xl opacity-75 group-hover:opacity-100 transition duration-500"></div>
+
+        <!-- Envelope Body -->
+        <div class="relative w-full h-full rounded-xl bg-gradient-to-br from-[#2a1f4a] via-[#1f173a] to-[#15102b] border border-champagne/40 shadow-2xl overflow-visible">
+          <!-- Peeking Letter Inside -->
+          <div class="envelope-letter-peek absolute inset-x-4 top-3 h-36 bg-ivory rounded-lg shadow-md transition-all duration-700 opacity-0 flex flex-col items-center justify-center p-4 text-center">
+            <span class="font-script text-2xl text-amber-700">My Babyy...</span>
+            <span class="text-[11px] text-stone-500 mt-1">Forever online, for you ❤</span>
+          </div>
+
+          <!-- Top Flap -->
+          <div class="envelope-flap absolute inset-x-0 top-0 h-28 z-20" style="clip-path: polygon(0 0, 50% 100%, 100% 0); background: linear-gradient(180deg, #36285e 0%, #241a42 100%); border-top: 1px solid rgba(243,210,140,0.5);"></div>
+
+          <!-- Bottom & Side Fold Lines (SVG overlay) -->
+          <svg class="absolute inset-0 w-full h-full pointer-events-none z-10 rounded-xl" viewBox="0 0 320 208" preserveAspectRatio="none">
+            <polyline points="0,208 160,106 320,208" fill="rgba(255,255,255,0.03)" stroke="rgba(243,210,140,0.28)" stroke-width="1.2" />
+            <line x1="0" y1="0" x2="160" y2="112" stroke="rgba(243,210,140,0.35)" stroke-width="1.2" />
+            <line x1="320" y1="0" x2="160" y2="112" stroke="rgba(243,210,140,0.35)" stroke-width="1.2" />
+          </svg>
+
+          <!-- Golden Wax Seal -->
+          <div class="wax-seal absolute left-1/2 top-[52%] -translate-x-1/2 -translate-y-1/2 z-30 w-14 h-14 rounded-full flex items-center justify-center border-2 border-amber-200/70 transition-transform duration-300 group-hover:scale-110">
+            <span class="font-serif text-xl font-bold text-amber-950 tracking-tighter">S❤A</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Open Button -->
+      <button onclick="openLetter()" class="group relative inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-champagne via-[#f7dda0] to-blush text-midnight font-semibold text-base sm:text-lg shadow-[0_10px_30px_rgba(243,210,140,0.35)] hover:shadow-[0_14px_40px_rgba(243,210,140,0.55)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300">
+        <span>Buka Surat Ini ✨</span>
+      </button>
+
+      <p class="text-xs text-ivory/50 mt-5">
+        Sentuh amplop atau tombol di atas • Nyalakan suara untuk suasana lebih hangat
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN APPLICATION (VISIBLE AFTER OPENING)
+       ========================================================= -->
+  <div id="mainApp" class="hidden relative z-10 min-h-screen flex flex-col">
+    
+    <!-- Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-midnight/75 border-b border-champagne/15">
+      <div class="max-w-5xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-2">
+        <!-- Brand / Couple Monogram -->
+        <button onclick="switchMode('slideshow')" class="flex items-center gap-2 text-left group">
+          <span class="w-8 h-8 rounded-full bg-champagne/15 border border-champagne/40 flex items-center justify-center text-champagne font-serif font-semibold text-sm">
+            S❤A
+          </span>
+          <div class="hidden sm:block">
+            <p class="font-serif text-base font-semibold text-ivory leading-none">For Alexa</p>
+            <p class="text-[11px] text-champagne/80 tracking-wider">Dec 31, 2026</p>
+          </div>
+        </button>
+
+        <!-- Mode Switcher Tabs -->
+        <nav class="flex items-center bg-white/5 p-1 rounded-full border border-white/10" aria-label="Navigasi Mode">
+          <button id="tab-slideshow" onclick="switchMode('slideshow')" class="mode-tab px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 bg-champagne text-midnight shadow">
+            Slideshow
+          </button>
+          <button id="tab-gallery" onclick="switchMode('gallery')" class="mode-tab px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 text-ivory/75 hover:text-ivory">
+            Galeri Kenangan
+          </button>
+          <button id="tab-letter" onclick="switchMode('letter')" class="mode-tab px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 text-ivory/75 hover:text-ivory">
+            Surat Lengkap
+          </button>
+        </nav>
+
+        <!-- Music On/Off Toggle -->
+        <button id="musicToggleBtn" onclick="toggleMusic()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-champagne/30 text-xs sm:text-sm text-champagne transition-all" aria-label="Toggle Musik">
+          <span id="musicIcon">🎵</span>
+          <span id="musicLabel" class="hidden sm:inline">Musik: On</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- =======================================================
+         VIEW 1: INTERACTIVE SLIDESHOW
+         ======================================================= -->
+    <main id="view-slideshow" class="flex-1 flex flex-col items-center justify-center px-4 sm:px-6 py-6 sm:py-10">
+      <div class="w-full max-w-4xl">
+        <!-- Slide Container (Touch swipeable) -->
+        <div id="slideStage" class="glass-card rounded-3xl p-5 sm:p-8 md:p-10 relative overflow-hidden min-h-[500px] flex flex-col justify-center">
+          <!-- Slide Content Injected by JS -->
+        </div>
+
+        <!-- Slideshow Controls -->
+        <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <!-- Prev / Next Buttons -->
+          <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-start">
+            <button id="prevSlideBtn" onclick="prevSlide()" class="px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-ivory text-sm font-medium transition-all flex items-center gap-1.5 disabled:opacity-35 disabled:cursor-not-allowed">
+              <span>←</span>
+              <span>Sebelumnya</span>
+            </button>
+            <button id="nextSlideBtn" onclick="nextSlide()" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-champagne to-blush text-midnight text-sm font-semibold shadow-lg hover:opacity-95 transition-all flex items-center gap-1.5 disabled:opacity-35 disabled:cursor-not-allowed">
+              <span>Lanjut</span>
+              <span>→</span>
+            </button>
+          </div>
+
+          <!-- Dot Indicators -->
+          <div id="slideDots" class="flex items-center gap-2"></div>
+
+          <!-- Auto-Play Toggle -->
+          <button id="autoPlayBtn" onclick="toggleAutoPlay()" class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-champagne/25 text-xs text-champagne/90 transition-all flex items-center gap-1.5">
+            <span id="autoPlayIcon">▶</span>
+            <span id="autoPlayText">Auto-Play: Off</span>
+          </button>
+        </div>
+
+        <p class="text-center text-[11px] text-ivory/40 mt-4">
+          Geser layar (swipe) atau gunakan tombol panah keyboard ← / → • Ketuk foto untuk memperbesar
+        </p>
+      </div>
+    </main>
+
+    <!-- =======================================================
+         VIEW 2: GALERI KENANGAN (ALL 10 PHOTOS)
+         ======================================================= -->
+    <section id="view-gallery" class="hidden flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      <div class="text-center mb-10">
+        <span class="text-xs uppercase tracking-[0.25em] text-champagne">10 Moments We Cherish</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-ivory mt-2">Galeri Kenangan Kita</h2>
+        <p class="text-sm sm:text-base text-ivory/70 mt-2 max-w-xl mx-auto">
+          Setiap senyum, tawa, dan pelukan kita sepanjang 6 bulan pertama ini. Ketuk foto mana saja untuk melihat lebih dekat.
+        </p>
+      </div>
+
+      <!-- Polaroid Grid -->
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- =======================================================
+         VIEW 3: SURAT LENGKAP (CONTINUOUS PARCHMENT LETTER)
+         ======================================================= -->
+    <section id="view-letter" class="hidden flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      <article class="parchment-card rounded-3xl p-6 sm:p-10 md:p-14 relative overflow-hidden">
+        <!-- Decorative Corner Flourish -->
+        <div class="text-center border-b border-amber-900/15 pb-6 mb-8">
+          <p class="text-xs uppercase tracking-[0.25em] text-amber-800/80 mb-2">December 31st, 2026 • New Year's Eve</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900">To my darling...</h2>
+          <p class="font-script text-4xl sm:text-5xl text-amber-800 mt-1">Alexa Euodia Yuwono</p>
+        </div>
+
+        <div class="space-y-5 text-stone-800 text-base sm:text-lg leading-relaxed font-normal">
+          <p>
+            Hy my babyy. I hope this letter finds you well. I was gonna manually write this letter... but... aku takut bisa hilang. So, aku mau buat letter yang bisa last forever (hopefully selagi masih ada internet). A website... or online letter. Yang bisa kamu baca, malam, pagi, siang? Everytime, everyday.
+          </p>
+          <p>
+            <strong>June 10th, 2026.</strong> Hari dimana i found the love of my life. My darling Alexa. And now, <strong>December 31st, 2026</strong>, last day of this year. 6 months we've been together. Susah senang, sedih bahagia, miskin atau kaya wkwkwk.
+          </p>
+          <p>
+            Thank you for being the love of my life, for bringing joy, peace, love and happiness into my life. Last christmas (asekk), i spend this exact night, alone in my bed and crying. But now, i spend it with the love of my life, and yours and my family. Thank God.
+          </p>
+          <p>
+            Semoga tahun depan kamu diberi kebahagiaan, kesehatan, dan berkat yang melimpah dari Tuhan. I'm so proud of what you have accomplished this year, and so so soo proud of the woman you've become.
+          </p>
+          <p>
+            And semoga Tuhan memberkati hubungan kita, melindungi kita, dan menjaga kita supaya tetap saling mencintai, saling mengerti, saling memaafkan dan tetap setia sampai Tuhan datang. May the Loving Father, Son, and the Holy Spirit bless you, and all your family, wherever they are.
+          </p>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-amber-900/15 text-right">
+          <p class="font-serif italic text-stone-700 text-base sm:text-lg">
+            ~With love and prayer, your loving boyfriend, love, future husband and friend...
+          </p>
+          <p class="font-script text-4xl sm:text-5xl text-rose-700 mt-2">Samuel ❤</p>
+        </div>
+      </article>
+
+      <div class="mt-6 flex justify-center gap-3">
+        <button onclick="switchMode('slideshow')" class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-champagne/30 text-sm text-ivory transition-all">
+          ← Kembali ke Slideshow
+        </button>
+        <button onclick="sendHug()" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-blush to-champagne text-midnight font-semibold text-sm shadow-lg transition-all">
+          Kirim Pelukan Balik ❤
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 text-center text-xs text-ivory/40 border-t border-white/5">
+      Made with endless love by Samuel for Alexa Euodia Yuwono • Forever Online ✨
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL (FULL-SCREEN PHOTO VIEWER)
+       ========================================================= -->
+  <div id="lightbox" class="fixed inset-0 z-[70] hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+    <!-- Close Button -->
+    <button onclick="closeLightbox()" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl flex items-center justify-center transition-all z-20" aria-label="Tutup">
+      &times;
+    </button>
+
+    <!-- Prev Photo -->
+    <button onclick="lightboxNav(-1, event)" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white text-xl flex items-center justify-center transition-all z-20" aria-label="Foto Sebelumnya">
+      ←
+    </button>
+
+    <!-- Photo Container -->
+    <div class="max-w-4xl max-h-[88vh] flex flex-col items-center" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="Kenangan Samuel & Alexa" class="max-h-[76vh] max-w-full rounded-xl shadow-2xl border border-white/15 object-contain" />
+      <div class="mt-3 text-center">
+        <p id="lightboxCaption" class="font-serif text-lg sm:text-xl text-champagne"></p>
+        <p id="lightboxCounter" class="text-xs text-ivory/60 mt-0.5"></p>
+      </div>
+    </div>
+
+    <!-- Next Photo -->
+    <button onclick="lightboxNav(1, event)" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white text-xl flex items-center justify-center transition-all z-20" aria-label="Foto Berikutnya">
+      →
+    </button>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: DATA, SLIDESHOW, COUNTER, AUDIO & CANVAS
+       ========================================================= -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. ALL 10 UPLOADED PHOTOS (EXACT FILENAMES)
+    // ---------------------------------------------------------
+    const PHOTOS = [
+      { src: "WhatsApp Image 2026-12-31 at 23.26.37.jpeg", caption: "My darling Alexa under the warm lights ✨", rotate: "-2.5deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.38.jpeg", caption: "That smile that always makes my day ❤", rotate: "2deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.39.jpeg", caption: "My favorite person in the whole world", rotate: "-1.8deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.40.jpeg", caption: "Every moment with you is a blessing", rotate: "2.5deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.41.jpeg", caption: "Our silly cowboy photobooth adventure 🤠", rotate: "-2deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.43.jpeg", caption: "Laughing & being goofy together wkwk", rotate: "1.8deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.45.jpeg", caption: "My safe place, my warmest hug 🤗", rotate: "-2.2deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.48.jpeg", caption: "Partners in crime & love forever", rotate: "2.2deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.26.53.jpeg", caption: "Snapshots of our 6-month journey 📸", rotate: "-1.5deg" },
+      { src: "WhatsApp Image 2026-12-31 at 23.27.07 (1).jpeg", caption: "Carrying you & our dreams into the New Year ❤", rotate: "1.8deg" }
+    ];
+
+    // Helper for graceful fallback if an image fails to load
+    function imgFallback(idx) {
+      return `this.onerror=null;this.src='https://placehold.co/600x750/1c1436/f3d28c?text=Memory+${idx + 1}';`;
+    }
+
+    // ---------------------------------------------------------
+    // 2. SLIDESHOW DATA (6 EMOTIONAL SLIDES)
+    // ---------------------------------------------------------
+    let currentSlide = 0;
+    const totalSlides = 6;
+    let autoPlayInterval = null;
+    let isAutoPlaying = false;
+    let counterInterval = null;
+
+    function renderSlide(index) {
+      currentSlide = index;
+      const stage = document.getElementById("slideStage");
+      let html = "";
+
+      if (index === 0) {
+        // Slide 1 — Forever Online
+        html = `
+          <div class="slide-animate grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-7 space-y-4 text-left">
+              <span class="inline-block text-xs uppercase tracking-[0.22em] text-champagne/90">Chapter 01 • Forever Online</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ivory leading-snug">
+                To my darling...<br/>
+                <span class="font-script text-4xl sm:text-5xl text-champagne font-normal">Alexa Euodia Yuwono</span>
+              </h2>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                Hy my babyy. I hope this letter finds you well. I was gonna manually write this letter... but... aku takut bisa hilang.
+              </p>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                So, aku mau buat letter yang bisa <span class="text-champagne font-medium">last forever</span> (hopefully selagi masih ada internet). A website... or online letter. Yang bisa kamu baca, malam, pagi, siang? <span class="italic text-blush">Everytime, everyday.</span>
+              </p>
+            </div>
+            <div class="md:col-span-5 grid grid-cols-2 gap-3 sm:gap-4 items-center">
+              ${polaroidHTML(0, "aspect-[3/4] -rotate-3")}
+              ${polaroidHTML(1, "aspect-[3/4] rotate-3 mt-6")}
+            </div>
+          </div>
+        `;
+      } else if (index === 1) {
+        // Slide 2 — Where It All Began (June 10th, 2026) + Live Counter
+        html = `
+          <div class="slide-animate grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-7 space-y-4 text-left">
+              <span class="inline-block text-xs uppercase tracking-[0.22em] text-champagne/90">Chapter 02 • Where It All Began</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ivory">
+                June 10th, 2026 ✨
+              </h2>
+
+              <!-- Live Real-Time Counter -->
+              <div class="rounded-2xl bg-midnight/70 border border-champagne/30 p-3.5 sm:p-4">
+                <p class="text-[11px] uppercase tracking-[0.2em] text-champagne/80 mb-2">Together Since June 10, 2026</p>
+                <div class="grid grid-cols-4 gap-2 text-center">
+                  <div class="bg-white/5 rounded-xl py-2 px-1">
+                    <div id="cnt-days" class="font-serif text-2xl sm:text-3xl font-bold text-champagne">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-ivory/60">Hari</div>
+                  </div>
+                  <div class="bg-white/5 rounded-xl py-2 px-1">
+                    <div id="cnt-hours" class="font-serif text-2xl sm:text-3xl font-bold text-ivory">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-ivory/60">Jam</div>
+                  </div>
+                  <div class="bg-white/5 rounded-xl py-2 px-1">
+                    <div id="cnt-mins" class="font-serif text-2xl sm:text-3xl font-bold text-ivory">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-ivory/60">Menit</div>
+                  </div>
+                  <div class="bg-white/5 rounded-xl py-2 px-1">
+                    <div id="cnt-secs" class="font-serif text-2xl sm:text-3xl font-bold text-blush">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-ivory/60">Detik</div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                June 10th, 2026. Hari dimana i found the love of my life. My darling Alexa. And now, <span class="text-champagne font-medium">December 31st, 2026</span>, last day of this year.
+              </p>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                6 months we've been together. Susah senang, sedih bahagia, miskin atau kaya wkwkwk.
+              </p>
+            </div>
+            <div class="md:col-span-5 grid grid-cols-2 gap-3 sm:gap-4 items-center">
+              ${polaroidHTML(2, "aspect-[3/4] -rotate-2")}
+              ${polaroidHTML(3, "aspect-[3/4] rotate-3 mt-6")}
+            </div>
+          </div>
+        `;
+      } else if (index === 2) {
+        // Slide 3 — From Tears to Joy
+        html = `
+          <div class="slide-animate grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-4 order-2 md:order-1">
+              ${polaroidHTML(4, "aspect-[4/3] -rotate-2")}
+              ${polaroidHTML(5, "aspect-[4/3] rotate-2")}
+            </div>
+            <div class="md:col-span-7 space-y-4 text-left order-1 md:order-2">
+              <span class="inline-block text-xs uppercase tracking-[0.22em] text-blush">Chapter 03 • From Tears to Joy</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ivory">
+                Thank You for Bringing Light ❤
+              </h2>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                Thank you for being the love of my life, for bringing joy, peace, love and happiness into my life.
+              </p>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                Last christmas (asekk), i spend this exact night, alone in my bed and crying. But now, i spend it with <span class="text-champagne font-medium">the love of my life</span>, and yours and my family. <span class="italic text-blush">Thank God.</span>
+              </p>
+            </div>
+          </div>
+        `;
+      } else if (index === 3) {
+        // Slide 4 — So Proud of You & New Year Wishes
+        html = `
+          <div class="slide-animate grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-7 space-y-4 text-left">
+              <span class="inline-block text-xs uppercase tracking-[0.22em] text-champagne/90">Chapter 04 • New Year Wishes</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ivory">
+                So, So, Soo Proud of You 🌟
+              </h2>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                Semoga tahun depan kamu diberi kebahagiaan, kesehatan, dan berkat yang melimpah dari Tuhan.
+              </p>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                I'm so proud of what you have accomplished this year, and <span class="text-champagne font-medium">so so soo proud</span> of the woman you've become.
+              </p>
+            </div>
+            <div class="md:col-span-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-4">
+              ${polaroidHTML(6, "aspect-[4/3] rotate-2")}
+              ${polaroidHTML(7, "aspect-[4/3] -rotate-2")}
+            </div>
+          </div>
+        `;
+      } else if (index === 4) {
+        // Slide 5 — Our Prayer & Promise
+        html = `
+          <div class="slide-animate grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-5 grid grid-cols-2 gap-3 sm:gap-4 items-center order-2 md:order-1">
+              ${polaroidHTML(8, "aspect-[3/4] -rotate-2")}
+              ${polaroidHTML(9, "aspect-[3/4] rotate-2 mt-6")}
+            </div>
+            <div class="md:col-span-7 space-y-4 text-left order-1 md:order-2">
+              <span class="inline-block text-xs uppercase tracking-[0.22em] text-blush">Chapter 05 • Our Prayer & Promise</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ivory">
+                Protected & Blessed by God 🙏
+              </h2>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed">
+                And semoga Tuhan memberkati hubungan kita, melindungi kita, dan menjaga kita supaya tetap saling mencintai, saling mengerti, saling memaafkan dan tetap setia sampai Tuhan datang.
+              </p>
+              <p class="text-ivory/90 text-base sm:text-lg leading-relaxed italic text-champagne/95">
+                May the Loving Father, Son, and the Holy Spirit bless you, and all your family, wherever they are.
+              </p>
+            </div>
+          </div>
+        `;
+      } else if (index === 5) {
+        // Slide 6 — Finale & Signature (Happy New Year!)
+        html = `
+          <div class="slide-animate text-center space-y-6">
+            <div>
+              <span class="inline-block px-4 py-1 rounded-full bg-champagne/15 border border-champagne/35 text-champagne text-xs uppercase tracking-[0.25em] mb-3">
+                🎆 Happy New Year 2027 🎆
+              </span>
+              <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-ivory">
+                Here's to Forever With You
+              </h2>
+            </div>
+
+            <!-- Signature -->
+            <div class="max-w-xl mx-auto py-3">
+              <p class="font-serif italic text-lg sm:text-xl text-ivory/85 leading-relaxed">
+                ~With love and prayer, your loving boyfriend, love, future husband and friend...
+              </p>
+              <p class="font-script text-5xl sm:text-6xl text-champagne mt-2 drop-shadow-[0_2px_18px_rgba(243,210,140,0.45)]">
+                Samuel ❤
+              </p>
+            </div>
+
+            <!-- Mini Floating Showcase Strip of All 10 Memories -->
+            <div class="pt-2">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-ivory/55 mb-3">Our 10 Memories (Ketuk untuk memperbesar)</p>
+              <div class="flex items-center gap-3 overflow-x-auto no-scrollbar py-2 px-1 justify-start sm:justify-center flex-nowrap sm:flex-wrap">
+                ${PHOTOS.map((p, i) => `
+                  <button onclick="openLightbox(${i})" class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden border-2 border-champagne/40 hover:border-champagne hover:scale-110 transition-all shadow-lg">
+                    <img src="${p.src}" alt="${p.caption}" onerror="${imgFallback(i)}" class="w-full h-full object-cover" />
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+
+            <!-- Interactive Finale Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <button onclick="launchCelebrationFireworks()" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-champagne to-amber-300 text-midnight font-semibold text-sm shadow-lg hover:scale-105 transition-all">
+                Nyalakan Kembang Api 🎆
+              </button>
+              <button onclick="sendHug()" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-blush to-rose-400 text-midnight font-semibold text-sm shadow-lg hover:scale-105 transition-all">
+                Kirim Pelukan Balik ❤
+              </button>
+              <button onclick="switchMode('letter')" class="px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-ivory text-sm transition-all">
+                Baca Surat Lengkap 📜
+              </button>
+              <button onclick="switchMode('gallery')" class="px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-ivory text-sm transition-all">
+                Lihat Semua Foto 📸
+              </button>
+            </div>
+          </div>
+        `;
+        // Trigger celebratory fireworks automatically on Finale slide
+        setTimeout(() => launchCelebrationFireworks(), 300);
+      }
+
+      stage.innerHTML = html;
+
+      // Update Counter if Slide 2 is active
+      if (counterInterval) clearInterval(counterInterval);
+      if (index === 1) {
+        updateTogetherCounter();
+        counterInterval = setInterval(updateTogetherCounter, 1000);
+      }
+
+      // Update Prev/Next Buttons & Dots
+      document.getElementById("prevSlideBtn").disabled = index === 0;
+      document.getElementById("nextSlideBtn").disabled = index === totalSlides - 1;
+      renderDots();
+    }
+
+    function polaroidHTML(photoIdx, extraClass = "") {
+      const p = PHOTOS[photoIdx];
+      return `
+        <div onclick="openLightbox(${photoIdx})" class="polaroid ${extraClass}" title="Ketuk untuk memperbesar">
+          <div class="w-full h-full overflow-hidden rounded-sm bg-stone-900">
+            <img src="${p.src}" alt="${p.caption}" onerror="${imgFallback(photoIdx)}" loading="lazy" />
+          </div>
+        </div>
+      `;
+    }
+
+    function renderDots() {
+      const container = document.getElementById("slideDots");
+      container.innerHTML = "";
+      for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement("button");
+        dot.setAttribute("aria-label", `Slide ${i + 1}`);
+        dot.className = `h-2.5 rounded-full transition-all duration-300 ${
+          i === currentSlide ? "w-8 bg-champagne" : "w-2.5 bg-white/25 hover:bg-white/50"
+        }`;
+        dot.onclick = () => renderSlide(i);
+        container.appendChild(dot);
+      }
+    }
+
+    function nextSlide() {
+      if (currentSlide < totalSlides - 1) renderSlide(currentSlide + 1);
+    }
+    function prevSlide() {
+      if (currentSlide > 0) renderSlide(currentSlide - 1);
+    }
+
+    function toggleAutoPlay() {
+      isAutoPlaying = !isAutoPlaying;
+      const icon = document.getElementById("autoPlayIcon");
+      const text = document.getElementById("autoPlayText");
+      if (isAutoPlaying) {
+        icon.textContent = "⏸";
+        text.textContent = "Auto-Play: On";
+        autoPlayInterval = setInterval(() => {
+          if (currentSlide < totalSlides - 1) {
+            renderSlide(currentSlide + 1);
+          } else {
+            toggleAutoPlay(); // Stop at Finale
+          }
+        }, 7500);
+      } else {
+        icon.textContent = "▶";
+        text.textContent = "Auto-Play: Off";
+        clearInterval(autoPlayInterval);
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 3. LIVE REAL-TIME COUNTER SINCE JUNE 10, 2026
+    // ---------------------------------------------------------
+    function updateTogetherCounter() {
+      const start = new Date("2026-06-10T00:00:00").getTime();
+      const now = Date.now();
+      const diff = Math.max(0, now - start);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      const dEl = document.getElementById("cnt-days");
+      if (dEl) {
+        dEl.textContent = days;
+        document.getElementById("cnt-hours").textContent = String(hours).padStart(2, "0");
+        document.getElementById("cnt-mins").textContent = String(mins).padStart(2, "0");
+        document.getElementById("cnt-secs").textContent = String(secs).padStart(2, "0");
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 4. POPULATE GALLERY (ALL 10 PHOTOS)
+    // ---------------------------------------------------------
+    function buildGallery() {
+      const grid = document.getElementById("galleryGrid");
+      grid.innerHTML = PHOTOS.map((p, i) => `
+        <div onclick="openLightbox(${i})" class="polaroid flex flex-col" style="transform: rotate(${p.rotate});">
+          <div class="aspect-[4/5] w-full overflow-hidden rounded-sm bg-stone-900">
+            <img src="${p.src}" alt="${p.caption}" onerror="${imgFallback(i)}" loading="lazy" />
+          </div>
+          <p class="mt-3 text-center font-serif italic text-stone-700 text-base leading-snug px-1">
+            ${p.caption}
+          </p>
+        </div>
+      `).join("");
+    }
+
+    // ---------------------------------------------------------
+    // 5. OPEN LETTER & MODE SWITCHING
+    // ---------------------------------------------------------
+    function openLetter() {
+      const wrapper = document.getElementById("envelopeWrapper");
+      wrapper.classList.add("envelope-opened");
+
+      // Sparkle firework burst on reveal
+      launchFirework(window.innerWidth * 0.5, window.innerHeight * 0.38);
+      setTimeout(() => launchFirework(window.innerWidth * 0.3, window.innerHeight * 0.3), 250);
+      setTimeout(() => launchFirework(window.innerWidth * 0.7, window.innerHeight * 0.3), 450);
+
+      // Start soft ambient music box
+      startMusic();
+
+      setTimeout(() => {
+        const cover = document.getElementById("coverScreen");
+        cover.style.opacity = "0";
+        cover.style.transform = "scale(1.03)";
+        setTimeout(() => {
+          cover.classList.add("hidden");
+          document.getElementById("mainApp").classList.remove("hidden");
+          renderSlide(0);
+          buildGallery();
+        }, 650);
+      }, 850);
+    }
+
+    function switchMode(mode) {
+      const views = ["slideshow", "gallery", "letter"];
+      views.forEach((v) => {
+        const el = document.getElementById(`view-${v}`);
+        const tab = document.getElementById(`tab-${v}`);
+        if (v === mode) {
+          el.classList.remove("hidden");
+          tab.className = "mode-tab px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 bg-champagne text-midnight shadow";
+        } else {
+          el.classList.add("hidden");
+          tab.className = "mode-tab px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 text-ivory/75 hover:text-ivory";
+        }
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // ---------------------------------------------------------
+    // 6. LIGHTBOX MODAL
+    // ---------------------------------------------------------
+    let lightboxIdx = 0;
+
+    function openLightbox(idx) {
+      lightboxIdx = idx;
+      updateLightbox();
+      document.getElementById("lightbox").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function updateLightbox() {
+      const p = PHOTOS[lightboxIdx];
+      const img = document.getElementById("lightboxImg");
+      img.src = p.src;
+      img.onerror = () => { img.src = `https://placehold.co/800x1000/1c1436/f3d28c?text=Memory+${lightboxIdx + 1}`; };
+      document.getElementById("lightboxCaption").textContent = p.caption;
+      document.getElementById("lightboxCounter").textContent = `${lightboxIdx + 1} / ${PHOTOS.length}`;
+    }
+
+    function lightboxNav(dir, e) {
+      if (e) e.stopPropagation();
+      lightboxIdx = (lightboxIdx + dir + PHOTOS.length) % PHOTOS.length;
+      updateLightbox();
+    }
+
+    function closeLightbox(e) {
+      if (e && e.target !== document.getElementById("lightbox")) return;
+      document.getElementById("lightbox").classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    // ---------------------------------------------------------
+    // 7. SEND HUG (FLOATING HEARTS + TOAST)
+    // ---------------------------------------------------------
+    let toastTimeout = null;
+    function sendHug() {
+      // Shower floating hearts
+      const emojis = ["❤", "💖", "✨", "💕", "🥰"];
+      for (let i = 0; i < 22; i++) {
+        setTimeout(() => {
+          const heart = document.createElement("div");
+          heart.className = "floating-heart text-2xl sm:text-3xl";
+          heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+          heart.style.left = `${8 + Math.random() * 84}vw`;
+          heart.style.animationDuration = `${2.5 + Math.random() * 1.8}s`;
+          document.body.appendChild(heart);
+          setTimeout(() => heart.remove(), 4500);
+        }, i * 85);
+      }
+      showToast("Pelukan diterima oleh Samuel! Happy New Year, my darling Alexa ❤");
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toastMessage").textContent = msg;
+      toast.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+      }, 4200);
+    }
+
+    // ---------------------------------------------------------
+    // 8. KEYBOARD & TOUCH SWIPE NAVIGATION
+    // ---------------------------------------------------------
+    document.addEventListener("keydown", (e) => {
+      const lbOpen = !document.getElementById("lightbox").classList.contains("hidden");
+      if (lbOpen) {
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowRight") lightboxNav(1);
+        if (e.key === "ArrowLeft") lightboxNav(-1);
+        return;
+      }
+      const slideshowVisible = !document.getElementById("view-slideshow").classList.contains("hidden") &&
+                               !document.getElementById("mainApp").classList.contains("hidden");
+      if (slideshowVisible) {
+        if (e.key === "ArrowRight") nextSlide();
+        if (e.key === "ArrowLeft") prevSlide();
+      }
+    });
+
+    // Touch Swipe on Slide Stage
+    let touchStartX = 0;
+    const stageEl = document.getElementById("slideStage");
+    stageEl.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    stageEl.addEventListener("touchend", (e) => {
+      const diff = touchStartX - e.changedTouches[0].screenX;
+      if (Math.abs(diff) > 45) {
+        if (diff > 0) nextSlide();
+        else prevSlide();
+      }
+    }, { passive: true });
+
+    // ---------------------------------------------------------
+    // 9. WEB AUDIO API: GENTLE ROMANTIC MUSIC-BOX
+    // ---------------------------------------------------------
+    let audioCtx = null;
+    let musicPlaying = false;
+    let musicTimer = null;
+    let noteStep = 0;
+
+    // Warm Cmaj7 - Am7 - Fmaj7 - G6 arpeggio frequencies (Hz)
+    const MELODY_NOTES = [
+      261.63, 329.63, 392.00, 493.88, 392.00, 329.63,
+      220.00, 261.63, 329.63, 392.00, 329.63, 261.63,
+      174.61, 220.00, 261.63, 329.63, 261.63, 220.00,
+      196.00, 246.94, 293.66, 392.00, 329.63, 293.66
+    ];
+
+    function playMusicBoxNote(freq) {
+      if (!audioCtx || !musicPlaying) return;
+      try {
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.055, now + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.2);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 2.3);
+      } catch (err) {
+        // Ignore audio errors gracefully
+      }
+    }
+
+    function startMusic() {
+      try {
+        if (!audioCtx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContext();
+        }
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        if (musicPlaying) return;
+
+        musicPlaying = true;
+        updateMusicUI();
+        playMusicBoxNote(MELODY_NOTES[noteStep % MELODY_NOTES.length]);
+        noteStep++;
+        musicTimer = setInterval(() => {
+          playMusicBoxNote(MELODY_NOTES[noteStep % MELODY_NOTES.length]);
+          noteStep++;
+        }, 680);
+      } catch (e) {
+        musicPlaying = false;
+        updateMusicUI();
+      }
+    }
+
+    function stopMusic() {
+      musicPlaying = false;
+      clearInterval(musicTimer);
+      updateMusicUI();
+    }
+
+    function toggleMusic() {
+      if (musicPlaying) stopMusic();
+      else startMusic();
+    }
+
+    function updateMusicUI() {
+      document.getElementById("musicIcon").textContent = musicPlaying ? "🎵" : "🔇";
+      document.getElementById("musicLabel").textContent = musicPlaying ? "Musik: On" : "Musik: Off";
+    }
+
+    // ---------------------------------------------------------
+    // 10. INTERACTIVE CANVAS: STARS, BOKEH & FIREWORKS
+    // ---------------------------------------------------------
+    const canvas = document.getElementById("bgCanvas");
+    const ctx = canvas.getContext("2d");
+    let stars = [];
+    let fireflies = [];
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      initSky();
+    }
+
+    function initSky() {
+      stars = Array.from({ length: 110 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.5 + 0.3,
+        alpha: Math.random(),
+        speed: Math.random() * 0.015 + 0.004
+      }));
+
+      fireflies = Array.from({ length: 24 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 3.5 + 1.5,
+        vx: (Math.random() - 0.5) * 0.3,
+        vy: -Math.random() * 0.35 - 0.1,
+        alpha: Math.random() * 0.45 + 0.15
+      }));
+    }
+
+    function launchFirework(x, y) {
+      const colors = ["#f3d28c", "#f4a6b8", "#fff3d1", "#ffd1dc", "#c4b5fd"];
+      const count = 42;
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+        const speed = Math.random() * 3.8 + 1.2;
+        particles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          alpha: 1,
+          decay: Math.random() * 0.015 + 0.012,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          size: Math.random() * 2.5 + 1.2
+        });
+      }
+    }
+
+    function launchCelebrationFireworks() {
+      for (let i = 0; i < 5; i++) {
+        setTimeout(() => {
+          const rx = canvas.width * (0.18 + Math.random() * 0.64);
+          const ry = canvas.height * (0.15 + Math.random() * 0.38);
+          launchFirework(rx, ry);
+        }, i * 320);
+      }
+    }
+
+    function animateCanvas() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Draw Twinkling Stars
+      stars.forEach((s) => {
+        s.alpha += s.speed;
+        const a = 0.25 + Math.abs(Math.sin(s.alpha)) * 0.75;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 248, 230, ${a})`;
+        ctx.fill();
+      });
+
+      // Draw Warm Golden Bokeh / Fireflies
+      fireflies.forEach((f) => {
+        f.x += f.vx;
+        f.y += f.vy;
+        if (f.y < -10) f.y = canvas.height + 10;
+        if (f.x < -10) f.x = canvas.width + 10;
+        if (f.x > canvas.width + 10) f.x = -10;
+
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(243, 210, 140, ${f.alpha})`;
+        ctx.fill();
+      });
+
+      // Draw Fireworks Particles
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.04; // Gentle gravity
+        p.alpha -= p.decay;
+
+        if (p.alpha <= 0) {
+          particles.splice(i, 1);
+          continue;
+        }
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = p.alpha;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+
+      requestAnimationFrame(animateCanvas);
+    }
+
+    window.addEventListener("resize", resizeCanvas);
+    window.onload = function () {
+      resizeCanvas();
+      animateCanvas();
+    };
+  </script>
+</body>
+</html>
